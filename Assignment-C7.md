@@ -1,0 +1,2 @@
+## Assignment C7, Extension
+### In this file I expand on what I had already built, I describe the different methods I used and what I had concluded was the best, I kept the same style of reporting as assignment C6, providing graphical proof of my results and clear explanations.
